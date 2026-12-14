@@ -1,0 +1,7 @@
+azure-functions
+azure-identity
+azure-mgmt-compute
+azure-mgmt-monitor
+azure-mgmt-costmanagement
+azure-storage-blob
+openpyxl
