@@ -1,5 +1,5 @@
-project_name = "automation-monitoring"
+project_name  = "automation-monitoring"
 instance_type = "t2.micro"
-environment = "dev"
+environment   = "dev"
 auto_shutdown = "true"
-ami = "ami-01a00762f46d584a1"
+ami           = "ami-01a00762f46d584a1"
